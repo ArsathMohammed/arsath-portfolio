@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+    <div class="hero-text">
+        <p class="eyebrow">Data Analyst · AI & DS</p>
+        <h1 id="typing-hero" class="typing"></h1>
+        <p class="hero-subtitle">
+            I analyze business data using SQL, Python, and dashboards to turn raw information into clear, actionable stories.
+        </p>
+        <div class="hero-actions">
+            <a href="/projects" class="btn primary">View Projects</a>
+            <a href="/contact" class="btn ghost">Contact Me</a>
+        </div>
+    </div>
+    <div class="hero-side">
+        <div class="stat-card">
+            <span class="stat-label">Current Role</span>
+            <span class="stat-value">Data Analyst</span>
+            <span class="stat-extra">Althi Solutions</span>
+        </div>
+        <div class="stat-card">
+            <span class="stat-label">Core Skills</span>
+            <span class="stat-value">SQL · Python · Tableau</span>
+        </div>
+    </div>
+</section>
+
+<section class="section-grid fade-in">
+    <div>
+        <h2>What I Do</h2>
+        <p>
+            I work across the data lifecycle: collecting, cleaning, transforming, and visualizing data so teams can make confident decisions.
+            I enjoy diving into messy spreadsheets and databases, then surfacing simple, visual insights.
+        </p>
+    </div>
+    <div>
+        <h3>Focus Areas</h3>
+        <ul class="list-tags">
+            <li>Data Cleaning & Preprocessing</li>
+            <li>Exploratory Data Analysis (EDA)</li>
+            <li>Dashboarding & Reporting</li>
+            <li>Statistical Insight & Trends</li>
+        </ul>
+    </div>
+</section>
+
+<section class="section-cards fade-in">
+    <h2>Featured Projects</h2>
+    <div class="cards">
+        <article class="card">
+            <h3>Twitter Sentiment Analysis (Naive Bayes)</h3>
+            <p>
+                Built a sentiment analysis model to classify tweets as positive, negative, or neutral using a Naive Bayes classifier,
+                including cleaning, preprocessing, and visualizing sentiment distribution.
+            </p>
+            <p class="card-tech">Python · Pandas · scikit-learn</p>
+        </article>
+        <article class="card">
+            <h3>Sales / Performance Dashboard</h3>
+            <p>
+                Designed an interactive dashboard (concept) to track KPIs, trends, and comparisons across time with
+                filters for regions and products.
+            </p>
+            <p class="card-tech">Tableau · Google Sheets</p>
+        </article>
+        <article class="card">
+            <h3>SQL Reporting & Automation</h3>
+            <p>
+                Wrote SQL queries to extract and aggregate data, turning recurring manual reports into consistent,
+                query-driven views.
+            </p>
+            <p class="card-tech">SQL · Excel · Python</p>
+        </article>
+    </div>
+</section>
+{% endblock %}

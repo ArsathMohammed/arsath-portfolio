@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-header">
+    <h1>Contact</h1>
+    <p>Let’s talk about data, dashboards, and analytics.</p>
+</section>
+
+<section class="section-grid fade-in">
+    <div>
+        <h2>Reach Out</h2>
+        <p>Email: <a href="mailto:arsathmhd6523@gmail.com">arsathmhd6523@gmail.com</a></p>
+        <p>Phone: <a href="tel:+918870660905">+91 88706 60905</a></p>
+        <p>LinkedIn: <a href="#" target="_blank">Your LinkedIn URL</a></p>
+        <p>GitHub: <a href="#" target="_blank">Your GitHub URL</a></p>
+        <p>Location: Coimbatore, India (optional)</p>
+    </div>
+    <div>
+        <h2>Quick Message (demo)</h2>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('This is a static demo form.');">
+            <label>
+                Name
+                <input type="text" required>
+            </label>
+            <label>
+                Email
+                <input type="email" required>
+            </label>
+            <label>
+                Message
+                <textarea rows="4" required></textarea>
+            </label>
+            <button type="submit" class="btn primary">Send Message</button>
+        </form>
+    </div>
+</section>
+{% endblock %}

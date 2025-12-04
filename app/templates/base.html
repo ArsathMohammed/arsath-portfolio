@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ title if title else "Portfolio" }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/main.css">
+    <script defer src="/static/js/main.js"></script>
+</head>
+<body>
+<header class="site-header">
+    <div class="logo">AM</div>
+    <nav class="nav">
+        <a href="/home">Home</a>
+        <a href="/about">About</a>
+        <a href="/projects">Projects</a>
+        <a href="/experience">Experience</a>
+        <a href="/contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+</header>
+<main>
+    {% block content %}{% endblock %}
+</main>
+<footer class="site-footer">
+    <p>© 2025 · Arsath Mohammed · Data Analyst</p>
+</footer>
+</body>
+</html>

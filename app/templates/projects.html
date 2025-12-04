@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-header">
+    <h1>Projects</h1>
+    <p>A few highlights of my work in analytics and AI.</p>
+</section>
+
+<section class="section-cards fade-in">
+    <div class="cards">
+        <article class="card">
+            <h3>Twitter Sentiment Analysis (Naive Bayes)</h3>
+            <p>
+                Collected tweet data, performed text preprocessing (tokenization, stop-word removal),
+                and used a Naive Bayes classifier to categorize tweets into positive, negative, or neutral sentiment.
+            </p>
+            <ul class="card-list">
+                <li>Cleaned and normalized text data.</li>
+                <li>Trained and evaluated a Naive Bayes model.</li>
+                <li>Visualized sentiment distribution and model performance.</li>
+            </ul>
+            <p class="card-tech">Python · Pandas · scikit-learn · Matplotlib</p>
+        </article>
+
+        <article class="card">
+            <h3>Exploratory Data Analysis (EDA) Case Studies</h3>
+            <p>
+                Performed EDA on sample business datasets to identify trends, outliers, and patterns,
+                using visualizations and summary statistics to drive insights.
+            </p>
+            <ul class="card-list">
+                <li>Worked with CSV/Excel data and databases.</li>
+                <li>Used Pandas and visualization libraries for analysis.</li>
+                <li>Summarized findings in clear, visual reports.</li>
+            </ul>
+            <p class="card-tech">Python · Pandas · Excel · Visualization</p>
+        </article>
+
+        <article class="card">
+            <h3>Dashboard Concepts for Business KPIs</h3>
+            <p>
+                Designed concepts for dashboards to track key KPIs such as revenue, retention, and churn,
+                using mock data to demonstrate layout and UX.
+            </p>
+            <ul class="card-list">
+                <li>Structured KPIs into clear groups and views.</li>
+                <li>Created filters and breakdowns by time and category.</li>
+                <li>Focused on readability and stakeholder needs.</li>
+            </ul>
+            <p class="card-tech">Tableau · Google Sheets</p>
+        </article>
+    </div>
+</section>
+{% endblock %}
